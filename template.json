@@ -1,0 +1,10 @@
+{
+  "Name": "Vue",
+  "Description": "basicly vuejs template of synthopages",
+  "Screenshot": "./screenshot.png",
+  "CodePackage": "./vuejs.tar.gz",
+  "BuildCommand": "npm run build",
+  "InstallCommand": "npm install",
+  "OutDir": "dist",
+  "RootDir": ""
+}
